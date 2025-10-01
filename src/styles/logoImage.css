@@ -1,0 +1,10 @@
+.logoImage
+{
+    display: flex;
+    flex-direction: row;
+    background-color: #8FD3EE;
+    margin: 0;
+    padding: 0;
+    align-items: center;
+
+}

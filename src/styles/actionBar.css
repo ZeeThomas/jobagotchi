@@ -1,0 +1,71 @@
+#bar
+{
+    display: flex;
+    flex-direction: column;
+    position: absolute;
+    top: 40%;
+    right: 50px;
+    width: auto;
+    height: auto;
+    gap: 20px;
+    
+}
+.main-button
+{
+    background-color: #fbb06f;
+    color: white;
+}
+.dropdown
+{
+    background-color: #fbb06f;
+    display: flex;
+    flex-direction: column;
+    border-radius: 20px;
+    padding: 30px;
+    gap: 10px;
+
+}
+.dropdown a
+{
+    padding-left: 20px;
+    background-color:#b27a4c;
+    font-size: 20px;
+    border-radius: 20px;
+}
+.container
+{
+    display: flex;
+    flex-direction: column;
+    gap: 0px;
+}
+.successful-toast
+{
+    background-color: white;
+    font-size: medium;
+    width: 300px;
+    height: 50px;
+
+}
+.input-container
+{
+    display: flex;
+    justify-content: center;
+    gap: 20px
+}
+.input-container input
+{
+    padding-left: 8px;
+    border: 1px solid white;
+}
+.input-container button
+{
+    background-color:#fbb06f;
+    color: white;
+    text-align: center;
+}
+.input-container button:hover
+{
+    
+    background-color: white;
+    color: #fbb06f;
+}

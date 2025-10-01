@@ -1,0 +1,69 @@
+.signUpForm
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%;
+    height: 30%;
+    gap: 0px;
+}
+label
+{
+    font-size: 20px;
+}
+.text-section
+{
+    display: flex;
+    flex-direction: column;
+    align-content: center;
+    text-align: center;
+    width: 100%;
+}
+form
+{
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    gap: 20px;
+   
+}
+.email-section
+{
+    display: flex;
+    flex-direction: column;
+    width: 100%
+}
+.name-section
+{
+    display: flex;
+    flex-direction: column;
+    width: 100%
+}
+.password-section
+{
+    display: flex;
+    flex-direction: column;
+    width: 100%
+}
+.button-section
+{
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    width: 100%
+}
+input
+{
+    border-radius: 20px;
+    height: 40px;
+    border-width: .6px;
+}
+button
+{
+    padding: 14px;
+    width: 70%;
+    border-radius: 12px;
+    font-size: 15px; 
+    color: #1F177C;
+    background-color: #8FD3EE;
+}

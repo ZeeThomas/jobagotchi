@@ -1,0 +1,46 @@
+progress
+{
+    width: 400px;
+    height: 20px;
+    -webkit-appearance: none;
+    appearance: none;
+    /*background-color: #fbb06f;*/
+}
+progress::-webkit-progress-value
+{
+    background-color: #fbb06f;
+    border-radius: 10px;
+}
+progress::-webkit-progress-bar {
+    background-color: #eee;
+    border-radius: 10px;
+  }
+#progress
+{
+    display: flex;
+    flex-direction: row;
+    background-color:#eee ;
+    align-items: center;
+    width: 400px;
+    border-radius: 10px;
+}
+span
+{
+    color: #fbb06f;
+    text-align: right;
+    padding-right: 5px;
+}
+.bar
+{
+    width: 20%;
+    height: 30px;
+    background-color: #fbb06f;
+    line-height: 30px;
+    color: #fbb06f;
+    border-radius: 10px;
+}
+#progress-bar-text{
+    width: auto;
+    color: black;
+    font-size: 30px;
+}
